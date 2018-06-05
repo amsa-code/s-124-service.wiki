@@ -12,7 +12,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * [How mature is the new S-124 XML format?](#are-there-problems-with-the-s-124-xml-schema) (are there any blockers and where is the specification?) 
 * [What is the data model of a NW?](#s-124-data-model) (should be visible in the XML schema which is where?) 
 * [How big is an NW message (old and new format)?](#how-often-are-nws-published-and-how-big-are-they) (e.g. min, max, avg size) 
-* [How many NWs are concurrently valid and what growth do we expect in the future?](#how-often-are-nws-published-and-how-big-are-they) (domestic vessels?) 
+* [How many NWs are concurrently valid and what growth do we expect in the future?](#how-many-concurrently-valid-nws-do-we-expect) (domestic vessels?) 
 * What limitations are there with the new NW format? (e.g. GML support in browser, mobile platform support, language platform support) 
 * [What is the lifecycle of a Navigational Warning?](#what-is-the-lifecycle-of-a-navigational-warning) (are they immutable or will updates occur to the S-124 XML file without status change?) 
 * How often do the different categories of user require updates? 
