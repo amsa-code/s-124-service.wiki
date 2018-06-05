@@ -49,7 +49,7 @@ To establish non-functional requirements (how the system should be)  we will nee
 
 Navigational Warnings are issued regularly by authorities and contain information that pose an immediate hazard to navigation.  In the region X below for instance, NWs are broadcast by the Australian RCC via Inmarsat-C as Enhanced Group Calls (EGC).  
 
-Figure 1: TODO what do the areas below signify (e.g. in terms of responsibility). 
+**Figure 1:** TODO what do the areas below signify (e.g. in terms of responsibility). 
 
 ![image1](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image1.png)
 
@@ -150,7 +150,9 @@ NNNN
 
 In the 90 days to 16 May 2018 360 NW EGC broadcasts were published by the Australian RCC. The average message size was 742 bytes, min size was 25 bytes, max size was 2156 bytes. 
 
-Figure 2: Distribution of Australian message sizes in bytes in plain text format over 90 days to 16 May 2018 
+**Figure 2:** Distribution of Australian message sizes in bytes in plain text format over 90 days to 16 May 2018 
+
+![image2](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image2.png)
 
 ## What is the new S-124 XML format for NWs? 
 
@@ -158,12 +160,8 @@ The S-124 Correspondence Group within IHO is tasked with developing a specificat
 
 The objective is to develop an S-100 product specification for Navigational Warnings (MSI/NWs) to improve dissemination and integration within bridge systems and shore systems via a digital format. The product specification is expected to contribute to the technical infrastructure of the e-navigation as designed by IMO and to the modernization of the Global Maritime Distress and Safety Systems (GMDSS).  
 
-Example of S-124 XML format 
-
- 
-
+### Example of S-124 XML format 
 Generated from a NIORD unit test: 
-
  
 ```xml
 <?xml version="1.0" encoding="UTF-8"?> 
@@ -247,9 +245,13 @@ Here are xml schema documents used by NIORD.  Is there a later version?
 
 Based on the schema, part of the data model for the message above is pictured: 
  
-Figure 3: S124_NWPreamble 
+**Figure 3:** S124_NWPreamble 
  
-Figure 4: S124_NavigationalWarningPart 
+![image3](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image3.png)
+
+**Figure 4:** S124_NavigationalWarningPart 
+
+![image4](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image4.png)
 
 ## Are there problems with the S-124 XML schema? 
 
