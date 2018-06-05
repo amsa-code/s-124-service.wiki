@@ -14,7 +14,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * How big is an NW message (old and new format)? (e.g. min, max, avg size) 
 * How many NWs are concurrently valid and what growth do we expect in the future? (domestic vessels?) 
 * What limitations are there with the new NW format? (e.g. GML support in browser, mobile platform support, language platform support) 
-* What is the lifecycle of a Navigational Warning? (are they immutable or will updates occur to the S-124 XML file without status change?) 
+* [What is the lifecycle of a Navigational Warning?](#what-is-the-lifecycle-of-a-navigational-warning) (are they immutable or will updates occur to the S-124 XML file without status change?) 
 * How often do the different categories of user require updates? 
 * What are the short-term use cases for the NWs (South Korean managed Browser client)? 
 * What are the long-term use cases for the NWs? (Vessel nav system integration) 
