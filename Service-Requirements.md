@@ -5,7 +5,7 @@ Under the umbrella of the Maritime Connectivity Platform countries in the Asia P
 To establish **functional requirements** (what the system should do)  we will need coverage of these issues: 
 
 * [What is a Navigational Warning (NW)?](#what-is-a-navigational-warning) 
-* Who currently receives NWs and for what purpose? (vessels) 
+* [Who currently receives NWs and for what purpose?](#who-currently-receives-nws-and-for-what-purpose) (vessels) 
 * Who else wants to receive NWs and for what purpose? (e.g relatives/friends of mariners, maritime companies, journalists, meteorological orgs, state, port and local authorities, rescue coordination centres, defence) 
 * What is the current format of a NW (Plain Text)? (is there a specification?) 
 * What is the proposed new format of a NW (S-124 XML) ? 
