@@ -20,12 +20,12 @@ A REST API with the following endpoints:
   "status": "CANCELLED" }] 
  ```
 * depending on the number of concurrently valid messages it may be a good idea for efficiency reasons (bandwidth) to include a parameter `updatedSince` which will only include messages that are current and that have been updated since the given timestamp.
-* `msgId` is the id used to retrieve the message content. Its existence is driven by a desire to leave all versions of the msg present still (and addressable) and the presumed fact that S-124 messages are mutable. The ability to access previous versions of the message should be an explicit requirement. 
+* `msgId` is the id used to retrieve the message content. Its existence is driven by a desire to leave all versions of the msg unchanged (and addressable) and the presumed fact that S-124 web service publications are mutable. The ability to access previous versions of the message should be an explicit requirement. 
 * Note that the above example is about 105 characters per message. A sample in the Australian region found 25 currently valid messages for early April 2018. For this sample the response size would be 25 x 105 bytes = 2.6KB. 
 * The presence of fields in the messages response should be individually justified in the light of requirements.   
-* Other field candidates for inclusion are valid-to, bounding-box (more?). The primary factors determining the presence of other fields are bandwidth constraints and the expected number of concurrently valid messages.  
-* The title, valid-to and bounding-box fields may all be used by a client to avoid the more expensive loading of full message details (TODO provide message size stats). Moreover, the bounding-box  field may be used by more primitive clients so that the complex objects presented in GML don't need to be consumed (However, I do notice a boundedBy element in the S-124 XML sample below that may serve that purpose if sufficiently constrained). 
-* Depending on the lifecycle of NW messages (does every change to a S-124 XML message involve cancellation and then publishing a new one?) it might not be necessary to include the last-updated field.  
+* Other field candidates for inclusion are *valid-to*, *bounding-box* (more?). The primary factors determining the presence of other fields are bandwidth constraints and the expected number of concurrently valid messages.  
+* The *title*, *valid-to* and *bounding-box* fields may all be used by a client to avoid the more expensive loading of full message details (TODO provide message size stats). Moreover, the *bounding-box* field may be used by more primitive clients so that the complex objects presented in GML don't need to be consumed (However, there is a *boundedBy* element in the S-124 XML sample below that may serve that purpose if sufficiently constrained). 
+* Depending on the lifecycle of NW messages (does every change to a S-124 XML message involve cancellation and then publishing a new one?) it might not be necessary to include the *last-updated* field.  
 
 **/nw/v1/messages/{msgId}**
 
