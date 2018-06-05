@@ -154,6 +154,11 @@ In the 90 days to 16 May 2018 360 NW EGC broadcasts were published by the Austra
 
 ![image2](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image2.png)
 
+## How many concurrently valid messages do we expect?
+A sample from early April 2018 for the Australian region showed that 26 warnings were current that day.
+
+TODO What is the range for European waters? Asian waters?
+
 ## What is the new S-124 XML format for NWs? 
 
 The S-124 Correspondence Group within IHO is tasked with developing a specification for NWs. 
