@@ -2,7 +2,7 @@
 
 Under the umbrella of the Maritime Connectivity Platform countries in the Asia Pan-Pacific region would like to publish Navigation Warnings for access by secure (and possibly authenticated) web-services. This site is a collaboration point for requirements, an API to fulfill the requirements, and examples of service implementation.
 
-Anyone can edit this wiki as long as they have a GitHub account (free). The pages use Github Markdown syntax.
+Anyone can edit this wiki as long as they have a GitHub account (free). The pages use [Github Markdown](https://guides.github.com/features/mastering-markdown/) syntax.
 
 * [Service Requirements](Service-Requirements)
 * [Service API](Service-API)
