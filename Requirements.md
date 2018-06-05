@@ -77,10 +77,11 @@ Here's an example:
 
 Initial Message 
 
+**Timestamp:**  12/APR/18 14:54:21 
+**Subject:** AUSCOAST 081/18 
+**Body:**
+
 ```
-Timestamp:  12/APR/18 14:54:21 
-Subject: AUSCOAST 081/18 
-Body: 
 P 121453Z APR 18 
 FM JRCC AUSTRALIA 
 TO AUSTRALIAN BORDER FORCE (AMBOC) 
@@ -108,72 +109,43 @@ PORT HEDLAND C2 PILE LIGHT K 1676.2 IN POSITION 19-59.62S 118-26.44E
 UNLIT 
 NNNN 
 /ENDTEXT 
-``
-Cancellation: 
 ```
-Timestamp: 16/APR/18 07:27:51 
+Cancellation: 
 
-Subject: CAN AUSCOAST 081/18 
+**Timestamp:** 16/APR/18 07:27:51 
+**Subject:** CAN AUSCOAST 081/18 
+**Body: **
 
-Body: 
-
+```
 R 160727Z APR 18 
-
 TO AUSTRALIAN BORDER FORCE (AMBOC) 
-
 AMS (NAVIGATION AIDS MAINTENANCE) 
-
 HQJOC 
-
 COAST RADIO DARWIN 
-
 COAST RADIO PERTH / PORT HEDLAND 
-
 HYDRO RAN 
-
 HQJOC MAROPS 
-
 NS OUTAGE 
-
 IOR 
-
 POR 
-
 CTG 627.0 
-
 WILUNA RADIO NT 
-
   
-
 BT 
-
 UNCLAS 
-
 SIC LTJ 
-
 SUBJ: AUSCOAST WARNING CANCELLATION 081/18 
-
 A.  JRCC AUSTRALIA 121456 UTC APR 2018 
-
 1.  /BEGINTEXT 
-
 SECURITE 
-
 FM JRCC AUSTRALIA 160727Z APR 18 
-
 CANCEL AUSCOAST WARNING 081/18 
-
 PORT HEDLAND C2 PILE LIGHT IN POSITION 19 59.62 S 118 26.44 E 
-
 RESTORED TO NORMAL 
-
 NNNN 
-
 /ENDTEXT 
-
 2. COAST RADIO STATIONS PSE BCAST CANCELLATION ONCE ONLY NEXT SKED 
 ```
-
 ## How often are NWs published and how big are they? 
 
 In the 90 days to 16 May 2018 360 NW EGC broadcasts were published by the Australian RCC. The average message size was 742 bytes, min size was 25 bytes, max size was 2156 bytes. 
@@ -195,149 +167,77 @@ Generated from a NIORD unit test:
  
 ```xml
 <?xml version="1.0" encoding="UTF-8"?> 
-
 <S124:DataSet xmlns:S124="http://www.iho.int/S124/gml/1.0" 
-
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-
     xmlns:gml="http://www.opengis.net/gml/3.2" 
-
     xmlns:S100="http://www.iho.int/s100gml/1.0" 
-
     xmlns:xlink="http://www.w3.org/1999/xlink" 
-
     xsi:schemaLocation="http://www.iho.int/S124/gml/1.0 S124.xsd" 
-
     gml:id="DK.NW-014-17"> 
-
     <gml:boundedBy> 
-
         <gml:Envelope srsName="EPSG:4326"> 
-
             <gml:lowerCorner>56.7 10.268</gml:lowerCorner> 
-
             <gml:upperCorner>56.7 10.268</gml:upperCorner> 
-
         </gml:Envelope> 
-
     </gml:boundedBy> 
-
     <imember> 
-
         <S124:S124_NWPreamble 
-
             gml:id="PR.DK.NW-014-17"> 
-
             <id>urn:mrn:iho:nw:dk:nw-014-17</id> 
-
             <messageSeriesIdentifier> 
-
                 <NameOfSeries>Danish Nav Warn</NameOfSeries> 
-
                 <typeOfWarning>coastal</typeOfWarning> 
-
                 <warningNumber>14</warningNumber> 
-
                 <year>17</year> 
-
                 <productionAgency> 
-
                     <language>eng</language> 
-
                     <text>DANISH MARITIME AUTHORITY</text> 
-
                 </productionAgency> 
-
                 <country>DK</country> 
-
             </messageSeriesIdentifier> 
-
             <sourceDate>2017-05-10</sourceDate> 
-
             <generalCategory>aids to navigation</generalCategory> 
-
             <generalArea>Kattegat</generalArea> 
-
             <locality> 
-
                 <language>eng</language> 
-
                 <text>Randers Fiord</text> 
-
             </locality> 
-
             <title> 
-
                 <language>eng</language> 
-
                 <text>Denmark. Kattegat. Randers Fiord. Light buoy 
-
                     replaced.</text> 
-
             </title> 
-
             <theWarningPart xlink:href="#DK.NW-014-17.1" /> 
-
         </S124:S124_NWPreamble> 
-
     </imember> 
-
     <member> 
-
         <S124:S124_NavigationalWarningPart 
-
             gml:id="DK.NW-014-17.1"> 
-
             <id>urn:mrn:iho:nw:dk:nw-014-17.1</id> 
-
             <geometry> 
-
                 <S100:pointProperty> 
-
                     <S100:Point gml:id="G.DK.NW-014-17.1" 
-
                         srsName="EPSG:4326"> 
-
                         <gml:pos> 56.7 10.268 
-
                         </gml:pos> 
-
                     </S100:Point> 
-
                 </S100:pointProperty> 
-
             </geometry> 
-
             <Subject> 
-
                 <language>eng</language> 
-
                 <text>The south cardinal light buoy in pos. 56° 42.0'N - 
-
                     010° 16.1'E has been replaced with a green buoy. 
-
                 </text> 
-
             </Subject> 
-
             <fixedDateRange> 
-
                 <timeOfDayStart>09:47:22Z</timeOfDayStart> 
-
                 <dateStart> 
-
                     <date>2017-05-10</date> 
-
                 </dateStart> 
-
             </fixedDateRange> 
-
             <header xlink:href="#PR.DK.NW-014-17" /> 
-
         </S124:S124_NavigationalWarningPart> 
-
     </member> 
-
 </S124:DataSet> 
 ```
  
