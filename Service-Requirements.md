@@ -266,7 +266,7 @@ Based on the Niord schema linked above.
 * With fixed enumerations how will we accommodate country changes (new countries do appear now and then!). New versions of the schema means software updates so perhaps better to make the schema more flexible now. 
 * The *Type* suffix on complex and simple types is unnecessary. Moreover it adds clutter, worsens readability and has an identical effect on code generated from the schema. There is no namespace ambiguity between xsd elements and types! 
 * The *fixedDateRange* element looks a bit odd but on inspection of the schema looks to allow for separate specification of a time range within a date range (e.g. daylight hours only for a week, was this really the intent?). TODO Send comment to S-124 CG to ask that the modelling intent be documented in the xsd so that the model itself can be assessed. 
-* Why does S124.xsd have top-level elements other than *DataSet*? 
+* Why does `S124.xsd` have top-level elements other than *DataSet*? 
 * Nit: *Subject* should be lower case for consistency 
 * Nit: *NameOfSeries* should be *nameOfSeries* for consistency 
 
