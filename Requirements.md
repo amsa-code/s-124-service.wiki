@@ -114,7 +114,7 @@ Cancellation:
 
 **Timestamp:** 16/APR/18 07:27:51 <br/>
 **Subject:** CAN AUSCOAST 081/18 <br/>
-**Body: ** <br/>
+**Body:** <br/>
 
 ```
 R 160727Z APR 18 
