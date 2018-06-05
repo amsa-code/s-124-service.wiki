@@ -9,11 +9,12 @@ A REST API with the following endpoints:
 
 ```json
 [{"id":"INC1234",  
-  "msgId":"INC1234v1" 
+  "msgId":"INC1234v1",
   "title": "AUSCOAST 180/15", 
   "last-updated": "2018-04-23T18:25:43.511Z", 
   "status": "PUBLISHED" }, 
-{"id":"D1245", 
+ {"id":"D1245", 
+  "msgId":"D1245v1",
   "title": "DISTRESS 2017/220", 
   "last-updated": "2018-04-23T18:26:12.511Z", 
   "status": "CANCELLED" }] 
