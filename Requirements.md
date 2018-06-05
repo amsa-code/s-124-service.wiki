@@ -2,7 +2,7 @@
 
 Under the umbrella of the Maritime Connectivity Platform countries in the Asia Pan-Pacific region would like to publish Navigation Warnings for access by secure (and possibly authenticated) web-services. This page is for gathering requirements for such a service. 
 
-To establish functional requirements (what the system should do)  we will need coverage of these issues: 
+To establish **functional requirements** (what the system should do)  we will need coverage of these issues: 
 
 * What is a Navigational Warning (NW)? 
 * Who currently receives NWs and for what purpose? (vessels) 
@@ -26,7 +26,7 @@ To establish functional requirements (what the system should do)  we will need c
 * What are our auditing requirements? 
 * What can we learn from Korea's SMART Navigation initiatives? (what NW schema do they use?) 
 
-To establish non-functional requirements (how the system should be)  we will need coverage of these issues: 
+To establish **non-functional requirements** (how the system should be)  we will need coverage of these issues: 
 
 * Secure protocols should be used exclusively (e.g. HTTPS)
 * Open standard formats and protocols should be used (e.g. GML is an OGC Standard) 
@@ -241,7 +241,7 @@ Generated from a NIORD unit test:
  
 ## S-124 Data Model 
 
-Here are xml schema documents used by NIORD.  Is there a later version? 
+[Here](https://github.com/NiordOrg/niord/tree/master/niord-s124/src/main/resources/xsd) are xml schema documents used by NIORD.  Is there a later version? 
 
 Based on the schema, part of the data model for the message above is pictured: 
  
