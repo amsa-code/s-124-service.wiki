@@ -51,6 +51,7 @@ Navigational Warnings are issued regularly by authorities and contain informatio
 
 Figure 1: TODO what do the areas below signify (e.g. in terms of responsibility). 
 
+![image1](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image1.png)
 
 Who currently receives NWs and for what purpose? 
 
