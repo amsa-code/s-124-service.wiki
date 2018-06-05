@@ -10,7 +10,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * [What is the current format of a NW (Plain Text)?](what-is-the-current-format-of-a-nw-plain-text) (is there a specification?) 
 * [What is the proposed new format of a NW (S-124 XML)?](#what-is-the-new-s-124-xml-format-for-nws) 
 * [How mature is the new S-124 XML format?](#are-there-problems-with-the-s-124-xml-schema) (are there any blockers and where is the specification?) 
-* What is the data model of a NW? (should be visible in the XML schema which is where?) 
+* [What is the data model of a NW?](#s-124-data-model) (should be visible in the XML schema which is where?) 
 * How big is an NW message (old and new format)? (e.g. min, max, avg size) 
 * How many NWs are concurrently valid and what growth do we expect in the future? (domestic vessels?) 
 * What limitations are there with the new NW format? (e.g. GML support in browser, mobile platform support, language platform support) 
@@ -23,7 +23,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * What will communication be like in the short and long-term? 
 * Do users need to be authenticated? 
 * What internationalisation support is required? (S-124 XML format has some support already) 
-* What are our auditing requirements? 
+* [What are our auditing requirements?](#what-are-our-auditing-requirements) 
 * What can we learn from Korea's SMART Navigation initiatives? (what NW schema do they use?) 
 
 To establish **non-functional requirements** (how the system should be)  we will need coverage of these issues: 
