@@ -19,7 +19,7 @@ A REST API with the following endpoints:
   "last-updated": "2018-04-23T18:26:12.511Z", 
   "status": "CANCELLED" }] 
  ```
-* depending on the number of concurrently valid messages it may be a good idea for efficiency reasons (bandwidth) to include a parameter `updatedSince` which will only include messages that are current and that have been updated since the given timestamp.
+* depending on the number of concurrently valid messages it may be a good idea for efficiency reasons (bandwidth) to include a parameter `updatedSince` which will only include messages that are current and that have been updated since the given timestamp. In this situation if a message ceases to be published it may be a good idea to change its status to EXPIRED or similar and ensure that change is recorded in the messages returned by this method for a period after expiration (say 24 hours).
 * `msgId` is the id used to retrieve the message content. Its existence is driven by a desire to leave all versions of the msg unchanged (and addressable) and the presumed fact that S-124 web service publications are mutable. The ability to access previous versions of the message should be an explicit requirement. 
 * Note that the above example is about 105 characters per message. A sample in the Australian region found 25 currently valid messages for early April 2018. For this sample the response size would be 25 x 105 bytes = 2.6KB. 
 * The presence of fields in the messages response should be individually justified in the light of requirements.   
