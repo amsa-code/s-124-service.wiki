@@ -8,7 +8,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * [Who currently receives NWs and for what purpose?](#who-currently-receives-nws-and-for-what-purpose) (vessels) 
 * [Who else wants to receive NWs and for what purpose?](#who-else-wants-to-receive-nws-and-for-what-purpose) (e.g relatives/friends of mariners, maritime companies, journalists, meteorological orgs, state, port and local authorities, rescue coordination centres, defence) 
 * [What is the current format of a NW (Plain Text)?](what-is-the-current-format-of-a-nw-plain-text) (is there a specification?) 
-* What is the proposed new format of a NW (S-124 XML) ? 
+* [What is the proposed new format of a NW (S-124 XML)?](#what-is-the-new-s-124-xml-format-for-nws) 
 * How mature is the new S-124 XML format? (are there any blockers and where is the specification?) 
 * What is the data model of a NW? (should be visible in the XML schema which is where?) 
 * How big is an NW message (old and new format)? (e.g. min, max, avg size) 
