@@ -25,6 +25,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * What internationalisation support is required? (S-124 XML format has some support already) 
 * [What are our auditing requirements?](#what-are-our-auditing-requirements) 
 * What can we learn from Korea's SMART Navigation initiatives? (what NW schema do they use?) 
+* What can we learn from the Baltic Navigational Warning Service (BNWS)?
 
 To establish **non-functional requirements** (how the system should be)  we will need coverage of these issues: 
 
