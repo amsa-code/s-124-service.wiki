@@ -15,6 +15,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * [How many NWs are concurrently valid and what growth do we expect in the future?](#how-many-concurrently-valid-nws-do-we-expect) (domestic vessels?) 
 * What limitations are there with the new NW format? (e.g. GML support in browser, mobile platform support, language platform support) 
 * [What is the lifecycle of a Navigational Warning?](#what-is-the-lifecycle-of-a-navigational-warning) (are they immutable or will updates occur to the S-124 XML file without status change?) 
+* [What are the advantages of using the S-124 format via a web service?](#what-are-the-advantages-of-using-the-s-124-format-via-a-web-service)
 * How often do the different categories of user require updates? 
 * What are the short-term use cases for the NWs (South Korean managed Browser client)? 
 * What are the long-term use cases for the NWs? (Vessel nav system integration) 
@@ -299,6 +300,10 @@ NW ::= PUBLISHED UPDATED* CANCELLED?
 Are there any use cases where we would update the S-124 XML (for example a tweak to the GML region) or fix invalid or non-compliant xml but not change the Inmarsat-C broadcast NW? Dave Moten assumes yes! (??). 
 
 We should bear in mind that an authoring system for S-124 warning should not have to support the update action (cancellation and republish is always an option). However, the S-124 lifecyle is connected to the Plain Text Inmarsat-c message lifecycle so it may not be desirable to cancel and republish a current NW Plain Text warning where no change in its content occurs (because of a change in GML only for instance)! 
+
+## What are the advantages of using the S-124 format via a web service?
+
+TODO
 
 ## What are our auditing requirements? 
 
