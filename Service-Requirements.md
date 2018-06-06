@@ -25,7 +25,7 @@ To establish **functional requirements** (what the system should do)  we will ne
 * What internationalisation support is required? (S-124 XML format has some support already) 
 * [What are our auditing requirements?](#what-are-our-auditing-requirements) 
 * What can we learn from Korea's SMART Navigation initiatives? (what NW schema do they use?) 
-* What can we learn from the Baltic Navigational Warning Service (BNWS)?
+* [What can we learn from the Baltic Navigational Warning Service (BNWS)?](#what-can-we-learn-from-the-baltic-navigational-warning-system-bnws)
 
 To establish **non-functional requirements** (how the system should be)  we will need coverage of these issues: 
 
@@ -312,7 +312,7 @@ The BNWS takes an interesting approach in that ships are expected to submit a Vo
 
 The purpose of BNWS is (from *Baltic Navigational Warning Service instance description_0.11.docx*):
 
->The purpose with the Baltic Navigational Warning service is to provide the service consumer, i.e. ship, with only those warnings that are relevant for that specific route that they intend to sail/are currently at and at the time specified in the route schedule. Moreover, the warnings will be displayed directly in ECDIS and automatically deleted when they are expired and no longer valid.
+>to provide the service consumer, i.e. ship, with only those warnings that are relevant for that specific route that they intend to sail/are currently at and at the time specified in the route schedule. Moreover, the warnings will be displayed directly in ECDIS and automatically deleted when they are expired and no longer valid.
 
 Its stated benefits are:
 
