@@ -167,6 +167,8 @@ The S-124 Correspondence Group within IHO is tasked with developing a specificat
 
 The objective is to develop an S-100 product specification for Navigational Warnings (MSI/NWs) to improve dissemination and integration within bridge systems and shore systems via a digital format. The product specification is expected to contribute to the technical infrastructure of the e-navigation as designed by IMO and to the modernization of the Global Maritime Distress and Safety Systems (GMDSS).  
 
+Documents for the correspondence group including the s-124 schema are [here](https://www.iho.int/srv1/index.php?option=com_content&view=article&id=611&Itemid=850&lang=en).
+
 ### Example of S-124 XML format 
 Generated from a NIORD unit test: 
  
