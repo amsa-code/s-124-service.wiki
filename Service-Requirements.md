@@ -250,7 +250,7 @@ Generated from a NIORD unit test:
  
 ## S-124 Data Model 
 
-[S124.xsd](https://github.com/amsa-code/s-124-service/tree/master/src/main/xsd/S124.xsd)(copied from S-124 CG documents).
+[S124.xsd](https://github.com/amsa-code/s-124-service/tree/master/src/main/xsd/S124.xsd) (copied from S-124 CG documents).
 
 Based on the schema, part of the data model for the message above is pictured: 
  
