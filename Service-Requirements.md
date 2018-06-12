@@ -157,9 +157,9 @@ In the 90 days to 16 May 2018 360 NW EGC broadcasts were published by the Austra
 ![image2](https://raw.githubusercontent.com/amsa-code/s-124-service/master/docs/images/image2.png)
 
 ## How many concurrently valid NWs do we expect?
-A sample from early April 2018 for the Australian region showed that 26 warnings were current that day.
-
-TODO What is the range for European waters? Asian waters?
+* A sample from early April 2018 for the Australian region showed that 26 warnings were current that day.
+* Advice from Per Lofbom is ~25 for Baltic region.
+* Japan NavArea XI lists 32 active NWs for 12 June 2018.
 
 ## What is the new S-124 XML format for NWs? 
 
