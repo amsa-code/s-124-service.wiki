@@ -320,7 +320,7 @@ Its stated benefits are:
 
 * Reduced workload – No need to manually plot positions/areas received by NAVTEX/voice communication at ENC/paper chart. This allows the navigator to concentrate on safely navigating the ship
 * Increased safety of navigation – According to London P&I Club Insurance inspections regularly find deficiencies in managing navigation warnings and notices to mariners as officers fail to implement navigational safety notices. By providing the notices directly to ships ECDIS manual work and risk of missing important information is reduced and T&P notices can be received digitally already before sent out as ENC updates. In addition all Temporary and Provisional (T&P) Notice to Mariners are not sent out today which means that full ECDIS ships, sailing paperless, do not get all notices. 
-* Reduced human errors – As warnings are provided digitally and seamlessly shown directly on ECDIS possible human errors possible errors in misunderstandings and manual plotting can be avoided.
+* Reduced human errors – As warnings are provided digitally and seamlessly shown directly on ECDIS, some human errors and misunderstandings and manual plotting can be avoided.
 * Increased Navigational Warning focus - Since only notices relevant for the planned and/ or actual route will be sent to the ECDIS, the Officer On Watch can concentrate on these and need not bother with warnings issued outside the adjacent areas.
 
 
